@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comércio Local - Cadastrar Loja</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Comércio Local</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="cadastrar.html" class="btn-nav">Cadastrar Loja</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="cabecalho-secao">
+      <h2>Anuncie o seu comércio conosco</h2>
+      <p>Alcance novos clientes e gere novas oportunidades na sua cidade.</p>
+    </div>
+
+    <div class="grid-cards">
+      <div class="card">
+        <h3>Visibilidade Máxima</h3>
+        <p>O seu negócio em destaque para moradores e visitantes da região.</p>
+      </div>
+      <div class="card">
+        <h3>Presença Organizada</h3>
+        <p>Apresente a sua categoria, descrição e contatos de forma clara.</p>
+      </div>
+      <div class="card">
+        <h3>Conexão Direta</h3>
+        <p>Facilite que novos clientes encontrem e conheçam a sua loja.</p>
+      </div>
+    </div>
+
+    <form class="form-card" id="form-loja">
+      <div class="campo">
+        <label for="nome">Nome do comércio</label>
+        <input type="text" id="nome" name="nome" placeholder="Ex.: Padaria Central" required />
+      </div>
+
+      <div class="campo">
+        <label for="categoria">Categoria</label>
+        <select id="categoria" name="categoria" required>
+          <option value="">Selecione uma categoria</option>
+          <option value="Mercados">Mercados</option>
+          <option value="Comidas">Comidas</option>
+          <option value="Serviços">Serviços</option>
+          <option value="Moda">Moda</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="descricao">Descrição</label>
+        <textarea id="descricao" name="descricao" rows="3" placeholder="Conte o que a sua loja oferece..."></textarea>
+      </div>
+
+      <button type="submit" class="btn-primario">Cadastrar Loja</button>
+    </form>
+  </main>
+
+  <footer>
+    Comércio Local - Valorizando nossa comunidade
+  </footer>
+
+</body>
+</html>

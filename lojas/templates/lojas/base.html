@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Comércio Local</title>
+
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'lojas/style.css' %}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Comércio Local</h1>
+
+        <nav>
+            <a href="{% url 'inicio' %}">Início</a>
+            <a href="{% url 'cadastrar' %}">Cadastrar Loja</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block conteudo %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        <p>Comércio Local - Valorizando nossa comunidade</p>
+    </footer>
+
+</body>
+</html>

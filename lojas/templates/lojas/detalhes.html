@@ -1,0 +1,21 @@
+{% extends 'lojas/base.html' %}
+
+{% block conteudo %}
+
+<div class="card">
+
+    <h2>{{ loja.nome }}</h2>
+
+    <p><strong>Categoria:</strong> {{ loja.categoria }}</p>
+
+    <p><strong>Endereço:</strong> {{ loja.endereco }}</p>
+
+    <p><strong>Contato:</strong> {{ loja.contato }}</p>
+
+    <p><strong>Horário:</strong> {{ loja.horario }}</p>
+
+    <a href="{% url 'inicio' %}">Voltar</a>
+
+</div>
+
+{% endblock %}
